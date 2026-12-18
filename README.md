@@ -4,7 +4,8 @@ A simple, fun quiz app built with plain HTML, CSS and JavaScript — no framewor
 
 ## Features
 
-- 10 general-knowledge questions
+- 24 general-knowledge questions in the bank; each game picks 10 at random
+- Questions and answer options are shuffled every game, so no two games are the same
 - 15-second timer per question
 - Instant feedback showing the correct answer
 - Progress bar and live score
